@@ -1,0 +1,205 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background-color: #00b4d8;
+}
+.nav-links{
+    text-align: right;
+}
+.nav-links ul li{
+    display: inline-block;
+    list-style: none;
+    padding: 8px 20px;
+    font-size: 20px;
+}
+.nav-links ul li a{
+    color: black;
+    text-decoration: none;
+    transition: 0.5s;
+}
+.nav-links ul li a:hover{
+    color: white;
+}
+
+.header{
+    height: 100vh;
+    width: 100%;
+    background-image: linear-gradient(rgba(4,9,30,0.5),rgba(4,9,30,0.7)),url("main\ background.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.headings{
+    text-align: center;
+}
+.headings p ,h1{
+    font-family: sans-serif;
+    color: white;
+}
+.headings h1{
+    font-size: 80px;
+}
+.headings p{
+    margin-bottom: 20px;
+    font-size: 40px;
+}
+.hero-btn{
+    margin-top: 20px;
+    padding: 10px 40px;
+    cursor: pointer;
+    transition: 0.5s;
+    font-weight: bold;
+}
+.hero-btn:hover{
+    background-color: #00b4d8;
+    border: 1px solid #00b4d8;
+}
+
+/* services section */
+
+.services{
+    height: 100vh;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.top-headings{
+    position: absolute;
+    top: 100px;
+    text-align: center;
+}
+.top-headings h2{
+    font-size: 50px;
+    font-family: sans-serif;
+}
+.top-headings p{
+    font-family: sans-serif;
+    margin-top: 20px;
+}
+.for{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    text-align: center;
+}
+.for_students , .for_services ,.for_design{
+    width: 20%;
+    margin-top: 70px;
+    position: relative;
+}
+.for h3{
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.for p{
+    font-family: 'Times New Roman', Times, serif;
+    margin-top: 20px;
+}
+.for i{
+    margin-top: 20px;
+    font-size: 50px;
+    margin-bottom: 20px;
+    color: blue;
+}
+
+@media (max-width:700px){
+    .for{
+        flex-direction: column;
+    }
+}
+
+/*  portfolio*/
+
+.portfolio_headings{
+    text-align: center;
+    font-family: sans-serif;
+    margin-bottom: 20px;
+}
+.portfolio_headings h2{
+    font-size: 50px;
+}
+.card_container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.card{
+    width: 300px;
+    height: 300px;
+    margin: 10px;
+    text-align: center;
+    border: 0.5px solid;
+    transition: 0.5s;
+}
+.card h2{
+    margin-bottom: 10px;
+}
+.card_img{
+    background-color: bisque;
+    height: 200px;
+    background-size: cover;
+    margin-bottom: 20px;
+    transition: 0.5s;
+}
+.img1{
+    background-image: url('tech.jpg');
+}
+.img2{
+    background-image: url('img2.jpg');
+}
+.img3{
+    background-image: url('img3.jpg');
+}
+.img4{
+    background-image: url('img4.jpg');
+}
+.img5{
+    background-image: url('img5.jpg');
+}
+.img6{
+    background-image: url('img6.jpg');
+}
+.img7{
+    background-image: url('img7.jpg');
+}
+.img8{
+    background-image: url('img8.jpg');
+}
+
+
+/*    our team    */
+
+.team_headings{
+    text-align: center;
+    font-family: sans-serif;
+    margin-bottom: 20px;
+    margin-top: 50px;
+}
+.team_headings h2{
+    font-size: 50px;
+}
+.team_members{
+    display: flex;
+    justify-content: center;
+    background-size: cover;
+    flex-wrap: wrap;
+    text-align: center;
+    gap: 20px;
+}
+.team_members img{
+    display: block;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
